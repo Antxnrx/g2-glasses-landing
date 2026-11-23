@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Even G2 — Smart glasses that look like glasses</title>
+  <meta name="description" content="Even G2 display smart glasses. A Mg/Ti frame, a display only you can see, and everyday intelligence in your line of sight." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div class="bigtype" aria-hidden="true">G2</div>
+  <canvas id="webgl" aria-label="3D model of the Even G2 glasses"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="#" data-goto="0">even<span>realities</span></a>
+    <nav>
+      <a href="#" data-goto="1">Design</a>
+      <a href="#" data-goto="3">Display</a>
+      <a href="#" data-goto="5">Features</a>
+    </nav>
+    <a class="btn btn-sm" href="#" data-goto="9">Pre-order</a>
+  </header>
+
+  <aside class="rail" aria-hidden="true">
+    <ol>
+      <li data-goto="0">Intro</li>
+      <li data-goto="1">Unfold</li>
+      <li data-goto="2">Craft</li>
+      <li data-goto="3">Display</li>
+      <li data-goto="4">Wear</li>
+      <li data-goto="5">Features</li>
+      <li data-goto="9">Own it</li>
+    </ol>
+  </aside>
+
+  <main class="overlays">
+    <section class="panel hero" data-i="0">
+      <p class="eyebrow">Introducing</p>
+      <h1>Even G2</h1>
+      <p class="lede">Smart glasses that look like <em>glasses.</em></p>
+      <div class="actions">
+        <a class="btn" href="#" data-goto="9">Pre-order</a>
+        <a class="btn ghost" href="#" data-goto="1">Watch it unfold ↓</a>
+      </div>
+    </section>
+
+    <section class="panel left" data-i="1">
+      <p class="kicker"><span>01</span> Unfold</p>
+      <h2>Glasses first.<br /><em>Computer second.</em></h2>
+      <p>At a glance, a beautifully made pair of frames. Open the temples and a quiet heads‑up display wakes up — no camera, no bulk, no fuss.</p>
+    </section>
+
+    <section class="panel right" data-i="2">
+      <p class="kicker"><span>02</span> Craft</p>
+      <h2>Magnesium.<br /><em>Titanium.</em></h2>
+      <p>A featherlight Mg/Ti frame with integrated hinges and battery pods tucked behind the ear — balanced to disappear on your face from morning to night.</p>
+      <dl class="stats">
+        <div><dt>Mg/Ti</dt><dd>Frame alloy</dd></div>
+        <div><dt>Rx</dt><dd>Prescription ready</dd></div>
+        <div><dt>All‑day</dt><dd>Battery in the pods</dd></div>
+      </dl>
+    </section>
+
+    <section class="panel bottom" data-i="3">
+      <p class="kicker"><span>03</span> Display</p>
+      <h2>A screen only <em>you</em> can see.</h2>
+      <p>A crisp green micro‑display floats in your line of sight. Invisible to everyone else, there the moment you need it.</p>
+    </section>
+
+    <section class="panel left" data-i="4">
+      <p class="kicker"><span>04</span> Wear</p>
+      <h2>Put them on.<br /><em>Forget they're there.</em></h2>
+      <p>Nose pads, temple tension and weight distribution tuned for a whole day of wear. People see your eyes — not a gadget.</p>
+    </section>
+
+    <section class="panel left features-panel" data-range="5-8">
+      <p class="kicker"><span>05</span> Everyday intelligence</p>
+      <ol class="features">
+        <li><h3>Translate</h3><p>Conversations captioned in your language, in real time.</p></li>
+        <li><h3>Navigate</h3><p>Turn‑by‑turn directions without looking down at a phone.</p></li>
+        <li><h3>Teleprompt</h3><p>Your notes scroll along as you speak.</p></li>
+        <li><h3>Even AI</h3><p>Ask anything. The answer appears, discreetly.</p></li>
+      </ol>
+    </section>
+
+    <section class="panel cta" data-i="9">
+      <p class="eyebrow">Even G2</p>
+      <h2>See the world.<br /><em>And a little more.</em></h2>
+      <div class="actions">
+        <a class="btn" href="#">Pre-order now</a>
+        <button class="btn ghost" type="button" data-export>Download 3D model (.glb)</button>
+      </div>
+      <footer>Concept landing page · 3D model built procedurally with three.js</footer>
+    </section>
+  </main>
+
+  <div id="scroll">
+    <div class="step"></div><div class="step"></div><div class="step"></div><div class="step"></div><div class="step"></div>
+    <div class="step"></div><div class="step"></div><div class="step"></div><div class="step"></div><div class="step"></div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true"><span></span>Scroll</div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
